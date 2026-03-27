@@ -1,0 +1,24 @@
+{
+  "name": "create-dev-harness",
+  "version": "0.0.1",
+  "description": "A minimal MCP-based dev harness for building AI-visible tools with shared artifacts and sandboxed context.",
+  "main": "index.js",
+  "bin": {
+    "create-dev-harness": "./index.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/divebynight/create-dev-harness.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/divebynight/create-dev-harness/issues"
+  },
+  "homepage": "https://github.com/divebynight/create-dev-harness#readme"
+}
